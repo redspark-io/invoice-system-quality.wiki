@@ -50,7 +50,7 @@
 
 ![Tela Sparker](https://github.com/redspark-io/invoice-system-quality/assets/140550968/d65b5c22-d004-4fad-9004-03a5d2f9125a)
 
-1.2 Modal criar/editar Sparker
+1.2 Modal Adicionar/Editar Sparker
 
 ![add spark](https://github.com/redspark-io/invoice-system-quality/assets/140550968/8881eb71-85ec-4a10-9c2e-73f177da44d3) ![edit spark](https://github.com/redspark-io/invoice-system-quality/assets/140550968/cbe89326-355f-4309-be53-aa936b2b731c)
 
