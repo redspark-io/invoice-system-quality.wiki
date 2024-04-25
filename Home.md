@@ -8,6 +8,9 @@
 
 ## Versão :0.1
 
+***
+
+
 ## **Histórico de Alterações**
 
 ##
@@ -16,11 +19,14 @@
 | --- | --- | --- | --- |
 | **1.0**| **17/04/2024**| **Criação**| **Alberto/Arthur**|
 
+***
+
+
 ## **Sumário**
 
 ---
 
-**1 Descrição da Interface**
+## **1 Descrição da Interface**
 
 1.1 Tela: Sparker 
 
@@ -76,18 +82,35 @@ ID Sparker
 Nome
 Day Off
 
-**1.5 Ações**
+**1.5 Ações tela Sparker**
 
 | **Ação**| **Hint**| **Descrição**|
 | --- | --- | --- |
 | ![btn_add_sparker](https://github.com/redspark-io/invoice-system-quality/assets/140550968/1148174d-985e-440b-a076-c185ef110872)                                                              | **-**| Abre o Modal de cadastro de Sparker |
 | ![procurar_por_id](https://github.com/redspark-io/invoice-system-quality/assets/140550968/322a9f04-8227-419f-8d50-c4e0a6dbf93d) | **-**| Permite encontrar Sparker pelo ID |
 | ![status](https://github.com/redspark-io/invoice-system-quality/assets/140550968/5134cf57-0090-4966-b20d-4aba67c95b4d) | **-**| Permite selecionar o status do Sparker |
-| ![aplicar_filtro](https://github.com/redspark-io/invoice-system-quality/assets/140550968/6695ffa9-1445-427c-b226-bb4fb32c255d) | **-**| Aplica o filtro de busca |
 | ![calendario](https://github.com/redspark-io/invoice-system-quality/assets/140550968/c676316d-c9ed-428a-8318-4db1426bea2e) | **-**| Permite colocar a data de nascimento do Sparker |
 | ![image](https://github.com/redspark-io/invoice-system-quality/assets/140550968/147675e0-fac2-4d2c-ade8-4990d48e8b0e) | **-**| Permite editar um perfil de um Sparker já criado |
 
+**1.5 Ações tela modal adicionar sparker**
 
+| **Ação**| **Hint**| **Descrição**|
+| --- | --- | --- |
+| ![campo_id_sparker](https://github.com/redspark-io/invoice-system-quality/assets/140550968/b6357a5d-7ebf-4e70-8fff-fa005cce85e2)                                                              | **-**| Permite adicionar um ID Sparker |
+| ![campo_nome](https://github.com/redspark-io/invoice-system-quality/assets/140550968/303aeab6-939e-441b-8800-e6f55ea58811) | **-**| Permite adicionar nome do Sparker |
+| ![calendario](https://github.com/redspark-io/invoice-system-quality/assets/140550968/c676316d-c9ed-428a-8318-4db1426bea2e) | **-**| Permite colocar a data de nascimento do Sparker |
+| ![btn_salvar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/356fcbc8-63b7-4e57-91e0-aed8c742fb81) | **-**| Permite salvar cadastro do Sparker |
+| ![btn_cancelar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/ee88bea2-a24f-4fc9-9c06-8377250702ac) | **-**| Permite cancelar o cadastro do Sparker  |
+
+**1.5 Ações tela modal editar sparker**
+
+| **Ação**| **Hint**| **Descrição**|
+| --- | --- | --- |
+| ![campo_id_sparker](https://github.com/redspark-io/invoice-system-quality/assets/140550968/b6357a5d-7ebf-4e70-8fff-fa005cce85e2)                                                              | **-**| Permite editar um ID Sparker |
+| ![campo_nome](https://github.com/redspark-io/invoice-system-quality/assets/140550968/303aeab6-939e-441b-8800-e6f55ea58811) | **-**| Permite editar nome do Sparker |
+| ![calendario](https://github.com/redspark-io/invoice-system-quality/assets/140550968/c676316d-c9ed-428a-8318-4db1426bea2e) | **-**| Permite colocar a data de nascimento do Sparker |
+| ![btn_salvar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/356fcbc8-63b7-4e57-91e0-aed8c742fb81) | **-**| Permite salvar cadastro do Sparker |
+| ![btn_cancelar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/ee88bea2-a24f-4fc9-9c06-8377250702ac) | **-**| Permite cancelar o cadastro do Sparker  |
 ---
 
 
@@ -103,11 +126,11 @@ O usuário deve estar autenticado e deve possuir permissão para acessar a funci
 
 **2.3 HU01 Adicionar Sparker**
 
-| **SENDO** um usuário com permissão<br><br>**EU QUERO** adicionar um sparker<br><br>**PARA** |
+| **SENDO** um usuário com permissão<br><br>**EU QUERO** adicionar um sparker<br><br> |
 | --- |
 
 | **Critérios de aceite** |
-
+| --- |
 
 | **CA01.** Adicionar Sparker | DADO QUE o usuário deseja adicionar um sparker<br><br>**E** que o usuário acesse a funcionalidade através do caminho de acesso, Home >> Sparkers >> Adicionar Sparker<br><br>**QUANDO** ele preencher o modal de cadastro<br><br>**ENTÃO** o sistema cadastra o novo Sparker.|
 | --- | --- |
