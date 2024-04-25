@@ -129,10 +129,10 @@ Versão :0.2
 
 **2.3 HU01 Adicionar/Editar Clientes**
 
-| **SENDO** um usuário com permissão**.**<br><br>**EU QUERO** adicionar/editar o perfil de um cliente<br><br>**PARA** adicionar um projeto |
+| **SENDO** um usuário com permissão.<br><br>**EU QUERO** adicionar/editar o perfil de um cliente<br><br>**PARA** adicionar um projeto |
 | --- |
 | **Critérios de aceite** |
 
 
-| **CA01.**Adicionar Sparker | **DADO QUE** o usuário deseja adicionar/editar o perfil de um cliente<br><br>**E** que o usuário acesse a funcionalidade através do caminho de acesso, Home >> Clientes>> Adicionar/Editar Cliente<br><br>**QUANDO** ele preencher o modal de cadastro/edição<br><br>**ENTÃO** o sistema cadastra/edita o novo cliente |
+| CA01.Adicionar Sparker | **DADO QUE** o usuário deseja adicionar/editar o perfil de um cliente<br><br>**E** que o usuário acesse a funcionalidade através do caminho de acesso, Home >> Clientes>> Adicionar/Editar Cliente<br><br>**QUANDO** ele preencher o modal de cadastro/edição<br><br>**ENTÃO** o sistema cadastra/edita o novo cliente |
 | --- | --- |
