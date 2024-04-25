@@ -26,7 +26,7 @@
 
 ---
 
-## **1 Descrição da Interface**
+###  **1 Descrição da Interface**
 
 1.1 Tela: Sparker 
 
@@ -38,9 +38,13 @@
 
 1.4 Regras de Apresentação
 
-1.5 Ações 
+1.5 Ações tela modal adicionar sparker
 
-**2 Detalhamento da História de Usuário**
+1.5.2 Ações tela modal editar sparker
+
+
+
+### **2 Detalhamento da História de Usuário**
 
 2.1 Formas de acesso
 
@@ -78,9 +82,7 @@ Disponível em : não tem
 
 **RA1.** A tela será apresentada com seguintes campos:
 
-ID Sparker
-Nome
-Day Off
+ID Sparker<br><br>Nome<br><br>Day Off
 
 **1.5 Ações tela Sparker**
 
@@ -102,7 +104,7 @@ Day Off
 | ![btn_salvar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/356fcbc8-63b7-4e57-91e0-aed8c742fb81) | **-**| Permite salvar cadastro do Sparker |
 | ![btn_cancelar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/ee88bea2-a24f-4fc9-9c06-8377250702ac) | **-**| Permite cancelar o cadastro do Sparker  |
 
-**1.5 Ações tela modal editar sparker**
+**1.5.2 Ações tela modal editar sparker**
 
 | **Ação**| **Hint**| **Descrição**|
 | --- | --- | --- |
