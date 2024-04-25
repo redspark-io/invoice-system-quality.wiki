@@ -34,7 +34,10 @@ Versão :0.2
 
 1.4 Regras de Apresentação
 
-1.5 Ações
+1.5 Ações na tela principal
+
+1.5.2 Ações tela modal
+
 
 ### **2 Detalhamento da História de Usuário**
 
