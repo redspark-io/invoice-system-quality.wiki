@@ -6,7 +6,7 @@
 
 Projeto: InVoice System
 
-Versão :0.2
+Versão :0.1
 
 
 ***
@@ -16,7 +16,7 @@ Versão :0.2
 
 | **Versão** | **Data** | **Descrição** | **Autor** |
 | --- | --- | --- | --- |
-| **2.0** | **24/04/2024** | **Criação** | **Alberto/Arthur** |
+| **1.0** | **24/04/2024** | **Criação** | **Alberto/Arthur** |
 
 
 ***
