@@ -88,7 +88,7 @@
 ***
 
 
-**1.5 Ações na tela principal**
+**1.5 Ações na tela principal clientes**
 
 | **Ação** | **Hint** | **Descrição** |
 | --- | --- | --- |
@@ -98,7 +98,7 @@
 | ![editar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/05c3949e-9251-4e78-8f77-145229b996c3) |     | Permite editar um cliente já criado |
 
 
-**1.5.2 Ações tela modal**
+**1.5.2 Ações tela modal clientes**
 
 | **Ação** | **Hint** | **Descrição** |
 | --- | --- | --- |
