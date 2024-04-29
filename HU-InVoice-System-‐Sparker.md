@@ -2,11 +2,11 @@
  
 
 
-## HU01- Adicionar/Editar Sparker
+### HU01- Adicionar/Editar Sparker
 
-## Projeto: InVoice System
+###  Projeto: InVoice System
 
-## Versão :0.1
+###  Versão :0.1
 
 ***
 
@@ -32,7 +32,7 @@
 
 1.2 Modal Sparker 
 
-1.1.2 Calendário Day Off 
+1.1.2 Data de Nascimento
 
 1.3 Protótipo 
 
@@ -54,7 +54,7 @@
 
 ---
 
-**1 Descrição da Interface**
+### **1 Descrição da Interface**
 
 1.1 Tela: Sparker
 
@@ -66,9 +66,11 @@
 
 
 
-1.1.2 Calendário Day Off
+1.1.2 Data de Nascimento
 
 ![calendario_sparker](https://github.com/redspark-io/invoice-system-quality/assets/140550968/b7b22315-ea2e-47d5-b2bb-a567a00ed804)
+
+***
 
 
 
@@ -82,7 +84,12 @@ Disponível em : não tem
 
 **RA1.** A tela será apresentada com seguintes campos:
 
-ID Sparker<br><br>Nome<br><br>Day Off
+- ID do Sparker
+- Nome do Sparker
+- Data de nascimento
+
+***
+
 
 **1.5 Ações tela Sparker**
 
@@ -120,11 +127,11 @@ ID Sparker<br><br>Nome<br><br>Day Off
 
 **2.1 Formas de acesso**
 
-**Home >> Sparker**
+- **Home >> Sparker**
 
 **2.2 Pré- condição**
 
-O usuário deve estar autenticado e deve possuir permissão para acessar a funcionalidade
+- **O usuário deve estar autenticado e deve possuir permissão para acessar a funcionalidade.**
 
 **2.3 HU01 Adicionar Sparker**
 
