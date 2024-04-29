@@ -4,9 +4,9 @@
 
 ### HU02- Adicionar/Editar Cliente
 
-Projeto: InVoice System
+### Projeto: InVoice System
 
-Versão :0.1
+### Versão :0.1
 
 
 ***
@@ -84,6 +84,9 @@ Versão :0.1
 - ID do cliente
 - Nome da empresa
 - Status
+
+***
+
 
 **1.5 Ações na tela principal**
 
