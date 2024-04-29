@@ -21,7 +21,7 @@
 
 ## **Sumário**
 
-**1 Descrição da Interface**
+### **1 Descrição da Interface**
 
 1.1 Tela: Rate Card
 
@@ -35,7 +35,7 @@
 
 1.5.1 Ações tela modal adicionar/editar rate card
 
-**2 Detalhamento da História de Usuário**
+### **2 Detalhamento da História de Usuário**
 
 2.1 Formas de acesso
 
@@ -45,7 +45,7 @@
 ***
 
 
-**1 Descrição da Interface**
+### **1 Descrição da Interface**
 
 1.1 Tela: Rate Card
 
@@ -77,6 +77,9 @@
 - Status
 - Salvar
 - Cancelar
+
+***
+
 
 **1.5 Ações na tela principal** **rate card**
 
@@ -112,7 +115,7 @@
 | **![btn_cancelar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/f879afcd-86aa-48f6-b47d-4674ba0dea74)** | **\-** | Permite cancelar o cadastro do rate card |
 
 
-**2 Detalhamento da História de Usuário**
+### **2 Detalhamento da História de Usuário**
 
 **2.1 Formas de acesso**
 
