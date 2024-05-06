@@ -115,7 +115,7 @@
 | --- | --- | --- |
 | ![campo_id_sparker](https://github.com/redspark-io/invoice-system-quality/assets/140550968/b6357a5d-7ebf-4e70-8fff-fa005cce85e2)                                                              | **-**| Permite editar um ID Sparker |
 | ![campo_nome](https://github.com/redspark-io/invoice-system-quality/assets/140550968/303aeab6-939e-441b-8800-e6f55ea58811) | **-**| Permite editar nome do Sparker |
-| ![calendario](https://github.com/redspark-io/invoice-system-quality/assets/140550968/c676316d-c9ed-428a-8318-4db1426bea2e) | **-**| Permite colocar a data de nascimento do Sparker |
+| ![calendario](https://github.com/redspark-io/invoice-system-quality/assets/140550968/c676316d-c9ed-428a-8318-4db1426bea2e) | **-**| Permite editar a data de nascimento do Sparker |
 | ![btn_salvar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/356fcbc8-63b7-4e57-91e0-aed8c742fb81) | **-**| Permite salvar cadastro do Sparker |
 | ![btn_cancelar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/ee88bea2-a24f-4fc9-9c06-8377250702ac) | **-**| Permite cancelar o cadastro do Sparker  |
 ---
