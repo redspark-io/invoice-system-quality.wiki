@@ -78,8 +78,6 @@
 
 **1.3 Protótipo**
 
-Disponível em : não tem
-
 **1.4 Regras de Apresentação**
 
 **RA1.** A tela será apresentada com seguintes campos:
