@@ -5,7 +5,7 @@
 
 Verificado no ambiente de FE em DEV
 
-Segue a evidência no Print e no link do vídeo abaixo:
+Evidência no Print e no link do vídeo abaixo:
 
 
 
@@ -14,4 +14,4 @@ Segue a evidência no Print e no link do vídeo abaixo:
 
 
 
-https://jam.dev/c/0ae0e028-7343-48ab-8b91-309b5aa09a0e
+Segue a evidência no link:https://jam.dev/c/0ae0e028-7343-48ab-8b91-309b5aa09a0e
