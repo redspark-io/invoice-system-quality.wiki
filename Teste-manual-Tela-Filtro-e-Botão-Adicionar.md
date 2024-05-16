@@ -10,7 +10,7 @@ Evidência no print Tela principal de Clientes
 
 
 
-![Image](https://github.com/redspark-io/invoice-system-quality/assets/140550968/4211cfb1-6686-4a28-9567-0e15e42941b6)
+![Tela Top Bar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/c6f7eb7a-e7ce-453a-ba0e-0182d687f36b)
 
 
 
