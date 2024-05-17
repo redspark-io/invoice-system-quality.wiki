@@ -33,7 +33,9 @@
 
 1.5 Ações na tela principal rate card
 
-1.5.1 Ações tela modal adicionar/editar rate card
+1.5.1 Ações tela modal adicionar rate card
+
+1.5.2 Ações tela modal editar rate card
 
 ### **2 Detalhamento da História de Usuário**
 
@@ -91,7 +93,7 @@
 | ![editar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/612547f9-4ed2-4ae8-9119-5ee8bfe0804a) |     | Permite editar um cliente já criado |
 
 
-**1.5.2 Ações tela modal adicionar/editar rate card**
+**1.5.2 Ações tela modal adicionar rate card**
 
 | **Ação** | **Hint** | **Descrição** |
 | --- | --- | --- |
@@ -102,6 +104,8 @@
 | ![Status](https://github.com/redspark-io/invoice-system-quality/assets/140550968/12f5861d-a3e6-4fe1-9c9d-fdf585854705) | **\-** | Permite filtrar o rate card pelo status |
 | **![btn_salvar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/4ceae2df-d907-470b-8ffb-033c34b9117d)** | **\-** | Permite salvar cadastro do rate card |
 | **![btn_cancelar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/c8382cc8-afa6-4c25-bf34-79522aaa019b)** | **\-** | Permite cancelar o cadastro do rate card |
+
+**1.5.2 Ações tela modal editar rate card**
 
 
 | **Ação** | **Hint** | **Descrição** |
