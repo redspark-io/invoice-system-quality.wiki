@@ -69,10 +69,8 @@ Sem protótipo
 
 **1.4 Regras de Apresentação**
 
-**RA1.** A tela pricipal será apresentada com seguintes campos:
+**RA1.** A tela principal será apresentada com seguintes campos:
 
-- Procurar por ano de referência
-- Filtrar por Status
 - Adicionar Período
 - Editar
 
@@ -91,8 +89,6 @@ Sem protótipo
 | **Ação** | **Hint** | **Descrição** |
 | --- | --- | --- |
 | ![Add Periodo](https://github.com/redspark-io/invoice-system-quality/assets/140550968/5637f1ba-f3c6-4cd9-acfc-81fb1e9a4a41) | **\-** | Abre o Modal de cadastro de Período |
-| ![Procure por ID](https://github.com/redspark-io/invoice-system-quality/assets/140550968/7177b6ed-e0a2-4fd2-af26-d60f016dc8fa) | **\-** | Permite encontrar período pelo ID |
-| ![status (1)](https://github.com/redspark-io/invoice-system-quality/assets/140550968/f604c62f-7b3f-4ceb-96a8-2d4a78158e41) | **\-** | Permite selecionar o status do Período |
 | ![editar](https://github.com/redspark-io/invoice-system-quality/assets/140550968/1569160e-3255-43eb-9625-761c5f42a659) | **\-** | Permite editar um período criado |
 
 
