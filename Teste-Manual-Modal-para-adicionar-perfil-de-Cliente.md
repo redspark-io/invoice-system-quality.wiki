@@ -1,7 +1,3 @@
-# Teste Manual Modal para adicionar perfil de Cliente
----
-
-
 ## Resumo do Testes
 Feito teste exemplo do modal ,criado na tela de clientes que segue o padrão dos demais itens .
 Ao clicar em Adicionar Cliente Modal e aberto para os devidos preenchimentos, Invoice ID ,Nome da Empresa Status ,Salvar ou Cancelar
