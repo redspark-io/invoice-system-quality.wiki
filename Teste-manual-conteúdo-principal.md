@@ -1,7 +1,3 @@
-# Teste Manual - Tela conteúdo principal 
-
----
-
 ## Resumo do Testes
 Tela conteúdo principal com todos os itens em funcionamento de acordo que foi proposto.
 
