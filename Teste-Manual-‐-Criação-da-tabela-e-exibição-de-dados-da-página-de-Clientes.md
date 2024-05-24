@@ -1,6 +1,3 @@
-# Teste Manual - Criação da tabela e exibição de dados da página de Clientes
-
----
 
 ## Resumo do Testes
 Tela Clientes : Criação da tabela e exibição de dados da página de Clientes , em funcionamento ,quando clicável na barra lateral **clientes**  na abertura da tela é apresentada a tela de exibição dos clientes ,botão editar abre modal mas em estado de  desenvolvimento .
