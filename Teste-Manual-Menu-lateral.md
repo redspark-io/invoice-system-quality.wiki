@@ -1,6 +1,3 @@
-#  Teste Manual - Menu lateral
----
-
 ## Resumo do Testes
 Menu Lateral fixado na em funcionamento na troca dos itens .
 
