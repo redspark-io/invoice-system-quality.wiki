@@ -1,17 +1,16 @@
-# Teste Manual Menu lateral
+#  Teste Manual - Menu lateral
+---
 
+## Resumo do Testes
+Menu Lateral fixado na em funcionamento na troca dos itens .
 
-**Menu Lateral fixado na tela conforme Print e video apresentado.**
+---
 
-Verificado no ambiente de FE em DEV
-
-Evidência no Print e no link do vídeo abaixo:
-
-
+## Resultados
 
 ![Image](https://github.com/redspark-io/invoice-system-quality/assets/140550968/6a48f81b-f670-449e-b8ce-5215cb30165e)
 
 
+Segue a evidência no link:https://jam.dev/c/edc95836-426c-416c-aa4b-947b734ea66a
 
-
-Segue a evidência no link:https://jam.dev/c/0ae0e028-7343-48ab-8b91-309b5aa09a0e
+**Verificado em  ambiente local de FE em DEV**
