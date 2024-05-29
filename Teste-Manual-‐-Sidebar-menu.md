@@ -1,4 +1,6 @@
+# Teste Manual - Sidebar menu
 
+---
 
 ## Resumo do Testes
 Botão Selecionar mockado, ícones referente aos itens configurado corretamente, Font family  palhetas de cores ajustados conforme e pedido no Figma.  
