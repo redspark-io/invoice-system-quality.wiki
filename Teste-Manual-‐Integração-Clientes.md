@@ -18,6 +18,10 @@ Preenchimento Modal
 Cliente devidamente cadastrado 
 ![Image](https://github.com/redspark-io/invoice-system-frontend/assets/140550968/0746656e-b926-4412-a9a5-9389e51b377d)
 
+Resultado na busca feito pelo Postman
+![Get cadastro ok](https://github.com/redspark-io/invoice-system-quality/assets/140550968/f23fc985-8fe6-4e64-9ca7-3ecf17564dd6)
+
+
 
 
 
