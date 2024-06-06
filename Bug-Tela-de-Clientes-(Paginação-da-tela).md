@@ -5,6 +5,17 @@ Feito teste manual com comportamento de adicionar/editar cliente preencher o cam
 ---
 ## Resultados
 
+Tela de Cliente, Adicionar Cliente abertura do Modal
+![Image](https://github.com/redspark-io/invoice-system-frontend/assets/140550968/a3d2daa9-e17d-4fdc-b29d-71af9fe8d4e2)
+
+
+Preenchimento Modal
+![Image](https://github.com/redspark-io/invoice-system-frontend/assets/140550968/e8c8cbe3-3049-409e-bbfe-0f6de1c77591)
+
+
+Cliente devidamente cadastrado 
+![Image](https://github.com/redspark-io/invoice-system-frontend/assets/140550968/0746656e-b926-4412-a9a5-9389e51b377d)
+
 Segue a evidência no link :https://jam.dev/c/d19f76f9-33f6-43b4-958d-95342c805ca1
 
 **Verificado em  ambiente local de FE em DEV**
