@@ -12,19 +12,41 @@ Neste teste manual é exibido a tela de clientes com fluxo em Adicionar/Editar C
 ![Image](https://github.com/redspark-io/invoice-system-frontend/assets/140550968/a3d2daa9-e17d-4fdc-b29d-71af9fe8d4e2)
 
 ### Preenchimento Modal
-![Image](https://github.com/redspark-io/invoice-system-frontend/assets/140550968/e8c8cbe3-3049-409e-bbfe-0f6de1c77591)
+![Modal ativo](https://github.com/redspark-io/invoice-system-quality/assets/140550968/1da3546b-4f38-4650-ada7-8ad9e71228e5)
+
 
 
 ### Cliente devidamente cadastrado 
-![Image](https://github.com/redspark-io/invoice-system-frontend/assets/140550968/0746656e-b926-4412-a9a5-9389e51b377d)
+![Lista cliente ativo](https://github.com/redspark-io/invoice-system-quality/assets/140550968/fb87b04d-6cd7-4d7b-9867-5a00304c42c0)
+
 
 ### Resultado na busca feito pelo Postman
-![Get cadastro ok](https://github.com/redspark-io/invoice-system-quality/assets/140550968/f23fc985-8fe6-4e64-9ca7-3ecf17564dd6)
+![Resultado GET Postman](https://github.com/redspark-io/invoice-system-quality/assets/140550968/a4d68477-5785-4d90-a0e1-287710f0d382)
+
+
+---
+
+### Tela de Cliente, Editar Cliente 
+
+![Botão editar cliente](https://github.com/redspark-io/invoice-system-quality/assets/140550968/17b24fe0-282f-46c4-800d-d321bffc008e)
+
+### Edição do Modal (No Momento foi feito a mudança somente no Status )
+
+![Modal Inativo](https://github.com/redspark-io/invoice-system-quality/assets/140550968/cb0dcc0e-9ba9-4712-a2f3-0bece21ba823)
+
+### Cliente editado com sucesso.
+
+![Lista cliente inativo](https://github.com/redspark-io/invoice-system-quality/assets/140550968/f1119b03-e935-4fa8-a296-64d6353a45aa)
+
+### Resultado na busca feito pelo Postman
+![Resultado false Postman](https://github.com/redspark-io/invoice-system-quality/assets/140550968/33bcd2b7-05d9-4529-ac70-90c2d0fbff29)
 
 
 
 
 
-Segue a evidência no link : https://jam.dev/c/8e047f83-4bc2-4803-8774-d2904a3a8cb1
+
+
+Segue a evidência no link : https://jam.dev/c/0cac2e0f-7f67-47bc-8de9-6c90272ed0f1
 
 **Verificado em  ambiente local de FE em DEV**
