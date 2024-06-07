@@ -3,7 +3,7 @@
 Neste teste manual é exibido a tela de clientes com fluxo em Adicionar/Editar Cliente 
 
 - **Adicionar perfil de Cliente**: Adicionando perfil de cliente, os dados serão enviados para o servidor, atualizando a tela de Clientes, o Cliente estará cadastro na lista
-- **Editando perfil de cliente**: Ao clicar no botão de editar cliente, Modal apresentará os dados cadastrados, tendo alguma atualização feita, ao salvar os dados preenchidos pelo usuário deverão ser atualizados.
+- **Editando perfil de cliente**: Ao clicar no botão de editar cliente, Modal apresentará os dados cadastrados, tendo alguma atualização que seja feita no cadastro, ao salvar os dados preenchidos pelo usuário deverão ser atualizados.
 
 ---
 ## Resultados
