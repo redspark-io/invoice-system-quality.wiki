@@ -3,9 +3,9 @@
 
 Neste teste manual seguimos na tela de Clientes no intuito de criar um projeto no cliente já cadastrado.
 
-- **Adicionar Projeto: Adicionando Projeto, os dados serão enviados para o servidor, atualizando a tela de Projeto, o Projeto estará cadastro na lista.
+- Adicionar Projeto: Adicionando Projeto, os dados serão enviados para o servidor, atualizando a tela de Projeto, o Projeto estará cadastro na lista.
 
-- **Editando Projeto: Ao clicar no botão de editar Projeto, Modal apresentará os dados cadastrados, tendo alguma atualização que seja feita no cadastro, ao salvar os dados preenchidos pelo usuário deverão ser atualizados.
+- Editando Projeto: Ao clicar no botão de editar Projeto, Modal apresentará os dados cadastrados, tendo alguma atualização que seja feita no cadastro, ao salvar os dados preenchidos pelo usuário deverão ser atualizados.
 
 ## Resultados
 ### Tela de Cliente ,Adicionar um novo Projeto
