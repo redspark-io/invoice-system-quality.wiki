@@ -1,4 +1,4 @@
-## Resumo do Testes
+## Integração Frontend e Backend Clientes
 
 Neste teste manual é exibido a tela de clientes com fluxo em Adicionar/Editar Cliente 
 
@@ -6,7 +6,7 @@ Neste teste manual é exibido a tela de clientes com fluxo em Adicionar/Editar C
 - **Editando perfil de cliente**: Ao clicar no botão de editar cliente, Modal apresentará os dados cadastrados, tendo alguma atualização que seja feita no cadastro, ao salvar os dados preenchidos pelo usuário deverão ser atualizados.
 
 ---
-## Resultados
+## Resumo dos testes Resultados
 
 ### Tela de Cliente, Adicionar Cliente abertura do Modal
 ![Image](https://github.com/redspark-io/invoice-system-frontend/assets/140550968/a3d2daa9-e17d-4fdc-b29d-71af9fe8d4e2)
