@@ -1,4 +1,4 @@
-## Adicionar/Editar Sparkers
+## Integração Frontend e Backend Sparker
 
 
 Neste teste manual vamos até a barra do menu lateral e clicamos em `Sparker`
