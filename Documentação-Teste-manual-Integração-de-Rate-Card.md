@@ -1,4 +1,4 @@
-## Adicionar/Editar Rate Card
+## Integração Frontend e Backend Rate Card
 
 
 Neste teste manual seguimos na tela de Clientes no intuito de criar um Rate Card no cliente/projetos já cadastrado.
