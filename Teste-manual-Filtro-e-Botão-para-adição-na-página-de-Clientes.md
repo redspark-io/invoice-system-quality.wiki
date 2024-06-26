@@ -1,6 +1,6 @@
 ## Resumo do Testes
 
-Filtro em funcionamento ,inicial Status em seguida Ativo e Inativo Botão adicionar cliente está posicionado nos itens da seção de Breadcumbs.
+Filtro em funcionamento ,inicial Status em seguida Ativo e Inativo Botão `adicionar cliente` está posicionado nos itens da seção de Breadcumbs.
 
 ---
 ## Resultados
