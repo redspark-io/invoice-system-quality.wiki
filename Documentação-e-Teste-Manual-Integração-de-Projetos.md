@@ -1,4 +1,4 @@
-## Resumo do Testes
+## Integração Frontend e Backend de Projetos
 
 
 Neste teste manual seguimos na tela de Clientes no intuito de criar um projeto no cliente já cadastrado.
@@ -7,7 +7,7 @@ Neste teste manual seguimos na tela de Clientes no intuito de criar um projeto n
 
 - Editando Projeto: Ao clicar no botão de editar Projeto, Modal apresentará os dados cadastrados, tendo alguma atualização que seja feita no cadastro, ao salvar os dados preenchidos pelo usuário deverão ser atualizados.
 
-## Resultados
+## Resumo do Testes Resultados
 ### Tela de Cliente ,Adicionar um novo Projeto
 ![Cliente selecionado](https://github.com/redspark-io/invoice-system-quality/assets/140550968/a5991005-45c4-4de1-a83b-251d3e4785c8)
 
