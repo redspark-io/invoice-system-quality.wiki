@@ -1,4 +1,4 @@
-## Adicionar/Editar Rate Card
+## Adicionar/Editar Sparkers
 
 
 Neste teste manual vamos até a barra do menu lateral e clicamos em `Sparker`
