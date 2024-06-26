@@ -10,7 +10,8 @@
 |  **Prioridade** : Alta         **Status** : Aprovado  **Executor**: Alberto/Arthur
 |  **Data de Criação**: 26/06/2024
 |  **Pré condição** : Estar logado como admin  
-|**Passos** 1 - Acessar o Sistema Invoice System
+|**Passos** 
+|           1 - Acessar o Sistema Invoice System
 |           2 - Clicar no Botão `Adicionar Projetos`
 |           3 - Preencher Modal criar um projeto no cliente já cadastrado.
 |           4 - Clicar no botão Salvar
