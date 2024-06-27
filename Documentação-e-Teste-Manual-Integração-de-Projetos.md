@@ -5,7 +5,7 @@
 * **Plano de Teste** : Funcionalidade integração Frontend e Backend na entidade Projetos
 * **Suíte de Teste** : Validação do Módulo (Projetos)
 
-|**Caso de Teste** : 1 **Resumo** : Adicionar Período/Editar Período    |
+|**Caso de Teste** : 1 **Resumo** : Adicionar Período/Editar Projetos    |
 | ---        
 |  **Prioridade** : Alta         **Status** : Aprovado  **Executor**: Alberto/Arthur
 |  **Data de Criação**: 26/06/2024
